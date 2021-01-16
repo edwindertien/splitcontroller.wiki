@@ -10,8 +10,9 @@ Welcome to the splitcontroller wiki!
 ### part list
 * for the Arduino control box:
   * Arduino due
-  * powerbank 8000mAh
-  * Ps4 controller
+  * powerbank 8000mAh with two USB-A outputs
+  * two short USB-micro cables, one to power the DUE and one to power the PS4 controller
+  * Ps4 controller with joysticks removed and button flex pcb 'patched' using the remap pcb
   * mega protoshield rev3
   * 22 x 1k resistor
   * 4 x 10 uF, 6.3V capacitor
