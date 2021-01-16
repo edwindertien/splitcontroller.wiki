@@ -8,16 +8,17 @@ Welcome to the splitcontroller wiki!
 * extend part list + sourcing
 
 ### part list
-* Arduino due
-* powerbank 8000mAh
-* Ps4 controller
-* mega protoshield rev3
-* 22 x 1k resistor
-* 4 x 10 uF, 6.3V capacitor
-* acylic glass bottom and top plate
-* 8 x 30 mm hex standoff + 16 x m3x10 screw
-* PS4 controller REMAP pcb 'easy mapper v3'
-* 2 x 12-LED RGB (neopixel style) Ring light
+* for the Arduino control box:
+  * Arduino due
+  * powerbank 8000mAh
+  * Ps4 controller
+  * mega protoshield rev3
+  * 22 x 1k resistor
+  * 4 x 10 uF, 6.3V capacitor
+  * acylic glass bottom and top plate
+  * 8 x 30 mm hex standoff + 16 x m3x10 screw
+  * PS4 controller REMAP pcb 'easy mapper v3'
+  * 2 x 12-LED RGB (neopixel style) Ring light
 
 * for the I2C/nunchuck option:
   * 2 x nunchuck controller
